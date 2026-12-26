@@ -1,0 +1,45 @@
+# Build and deployment output
+/build/
+/build-*/
+/portable/
+/dist/
+/bin/
+CMakeCache.txt
+CMakeFiles/
+*.pro.user*
+CMakeLists.txt.user*
+*.exe
+*.dll
+*.a
+*.o
+*.obj
+*.pdb
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local user data and authorization
+/Exchange/
+/Logs/
+local_unlock.json
+read.grants.json
+write.grants.json
+session.enabled
+write.enabled
+transactions.jsonl
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+tunnel-client.yaml
+tunnel-client.yml
+runtime.key
+.evol-*.tmp
+
+# IDE settings
+/.qtcreator/
+/.vscode/
